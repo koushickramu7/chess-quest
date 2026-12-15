@@ -1,0 +1,10 @@
+{
+  "appId": "com.chessquest.game",
+  "appName": "Chess Quest",
+  "webDir": "www",
+  "backgroundColor": "#110b0e",
+  "android": {
+    "backgroundColor": "#110b0e",
+    "allowMixedContent": false
+  }
+}
